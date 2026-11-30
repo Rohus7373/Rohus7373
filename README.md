@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Rohus-FF0000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Futuro%20Ing.%20en%20Inform%C3%A1tica-FF7F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/-Futura%20Ing.%20en%20Inform%C3%A1tica-FF7F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/-Rob%C3%B3tica-FFD400?style=for-the-badge&labelColor=FFD400&color=FFD400" />
 </p>
 
@@ -69,11 +69,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TU-USUARIO">
+  <a href="https://github.com/Rohus7373">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/TU-USUARIO">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
