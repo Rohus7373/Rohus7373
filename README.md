@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="rainbow-title.svg" alt="¡Hola, soy Rohus! Bienvenido a mi perfil" width="800" />
+  <img src="rainbow-title.svg?v=2" alt="¡Hola, soy Rohus! Bienvenido a mi perfil" width="800" />
 </p>
 
 <p align="center">
