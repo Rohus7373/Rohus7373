@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF3B3B&center=true&vCenter=true&width=600&lines=%C2%A1Hola%2C+soy+Rohus!+%F0%9F%91%8B;Bienvenido+a+mi+perfil+%E2%9C%A8" alt="Saludo animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF7F00&center=true&vCenter=true&width=600&lines=%C2%A1Hola%2C+soy+Rohus!+%F0%9F%91%8B;Bienvenido+a+mi+perfil+%E2%9C%A8" alt="Saludo animado" />
 </h1>
 
 <p align="center">
