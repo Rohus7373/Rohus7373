@@ -4,8 +4,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Rohus-FF0000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Ingenier%C3%ADa%20en%20Inform%C3%A1tica-FF7F00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/-Club%20de%20Rob%C3%B3tica-FFD400?style=for-the-badge&labelColor=FFD400&color=FFD400" />
+  <img src="https://img.shields.io/badge/-Futuro%20Ing.%20en%20Inform%C3%A1tica-FF7F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/-Rob%C3%B3tica-FFD400?style=for-the-badge&labelColor=FFD400&color=FFD400" />
 </p>
 
 ---
@@ -20,13 +20,13 @@
 
 ### Qué hace
 
-- Buscador de libros por **nombre** o **código de barras**
-- Préstamo de libros a usuarios, buscándolos por **RUT** o nombre
-- **Ranking de lectores** (con filtro por curso)
-- Plazo de devolución de 10 días hábiles y **notificador de atrasos** para la bibliotecaria
-- Impresión de **boleta** con impresora térmica
-- Login con cuentas separadas: administración y consulta
-- Vista de catálogo con tarjetas y detalle de cada libro
+- 🔎 Buscador de libros por **nombre** o **código de barras**
+- 📖 Préstamo de libros a usuarios, buscándolos por **RUT** o nombre
+- 🏆 **Ranking de lectores** (con filtro por curso)
+- ⏰ Plazo de devolución de 10 días hábiles y **notificador de atrasos** para la bibliotecaria
+- 🧾 Impresión de **boleta** con impresora térmica
+- 🔐 Login con cuentas separadas: administración y consulta
+- 🗂️ Vista de catálogo con tarjetas y detalle de cada libro
 
 <p align="center">
   <img src="https://img.shields.io/badge/-%F0%9F%9B%A0%EF%B8%8F%20Tecnolog%C3%ADas-FFD400?style=for-the-badge&labelColor=FFD400&color=FFD400" />
@@ -46,10 +46,10 @@
   <img src="https://img.shields.io/badge/-%F0%9F%8C%B1%20Sobre%20m%C3%AD-00B140?style=for-the-badge" />
 </p>
 
-- Estudiare **Ingeniería en Informática**
-- Me gusta la **robótica**
-- Me encanta crear proyectos que ayuden de alguna forma en la sociedad
-- Siempre aprendiendo algo nuevo
+- 🎓 Estudiaré **Ingeniería en Informática**
+- 🤖 Me gusta la **robótica**
+- 💡 Me encanta crear proyectos que ayuden de alguna forma en la sociedad
+- 📚 Siempre aprendiendo algo nuevo
 
 <p align="center">
   <img src="https://img.shields.io/badge/-%F0%9F%92%BB%20Lo%20que%20uso-0088FF?style=for-the-badge" />
@@ -69,8 +69,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rohus7373>
+  <a href="https://github.com/TU-USUARIO">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/TU-USUARIO">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
