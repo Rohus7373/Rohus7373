@@ -1,6 +1,6 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF7F00&center=true&vCenter=true&width=600&lines=%C2%A1Hola%2C+soy+Rohus!+%F0%9F%91%8B;Bienvenido+a+mi+perfil+%E2%9C%A8" alt="Saludo animado" />
-</h1>
+<p align="center">
+  <img src="rainbow-title.svg" alt="¡Hola, soy Rohus! Bienvenido a mi perfil" width="800" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Rohus-FF0000?style=for-the-badge" />
